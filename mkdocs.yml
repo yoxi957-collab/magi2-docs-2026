@@ -1,0 +1,5 @@
+site_name: MAGI-2 Architecture & Economics Docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
